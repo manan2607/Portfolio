@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manan Gupta | Data Scientist</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Load Font Inter --><link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0d1117; /* Dark background */
+            color: #c9d1d9; /* Light gray text */
+        }
+        .section-title {
+            color: #2563eb; /* Deep Blue Accent */
+            border-left: 4px solid #2563eb;
+            padding-left: 1rem;
+        }
+        .card {
+            transition: transform 0.3s, box-shadow 0.3s;
+            cursor: pointer; /* Indicate it's clickable */
+            display: block; /* Ensure the link behaves like a block container */
+            text-decoration: none; /* Remove underline from the anchor */
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 16px rgba(37, 99, 235, 0.2); /* Shadow based on new deep blue */
+            text-decoration: none; /* Ensure no underline */
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Header / Hero Section --><header class="py-16 px-4 sm:px-6 lg:px-8 bg-[#161b22] shadow-lg rounded-b-xl">
+        <div class="max-w-6xl mx-auto">
+            <div class="flex flex-col justify-between">
+                
+                <!-- Main Title & CTA Row -->
+                <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center">
+                    <div>
+                        <h1 class="text-4xl sm:text-5xl font-extrabold text-white tracking-tight">
+                            Manan Gupta 
+                        </h1>
+                        <p class="text-xl sm:text-2xl mt-2 font-light text-[#8b949e]">
+                            Aspiring Data Scientist & MLOps Engineer
+                        </p>
+                        <!-- Updated DSA/Graduation Emphasis --><div class="mt-4 flex flex-wrap gap-x-4 gap-y-2 text-sm font-medium">
+                            <span class="text-[#2563eb] border border-[#2563eb] px-2 py-1 rounded-full">B.Tech (AI & DS), SPPU Pune University - VIIT</span>
+                            <span class="text-white bg-[#2563eb] px-2 py-1 rounded-full">DSA Mastery: 350+ LeetCode Solved</span>
+                        </div>
+                    </div>
+                    <div class="mt-6 sm:mt-0 space-x-4 flex-shrink-0">
+                        <a href="#projects" class="inline-block px-6 py-3 bg-[#2563eb] text-white font-semibold rounded-lg shadow-md hover:bg-[#60a5fa] transition duration-200">
+                            View Projects
+                        </a>
+                        <a href="#experience" class="inline-block px-6 py-3 border border-[#2563eb] text-[#2563eb] font-semibold rounded-lg shadow-md hover:bg-[#2563eb]/20 transition duration-200">
+                            Experience
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Contact Bar -->
+                <div class="mt-8 pt-4 border-t border-[#30363d] flex flex-wrap gap-4 justify-start">
+                    <a href="mailto:manangupta.2607@google.com" class="text-sm font-medium text-[#c9d1d9] hover:text-[#2563eb] transition duration-150 flex items-center">
+                        <svg class="w-4 h-4 mr-1 text-[#2563eb]" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                        Email
+                    </a>
+                    <a href="https://github.com/manan2607" target="_blank" class="text-sm font-medium text-[#c9d1d9] hover:text-[#2563eb] transition duration-150 flex items-center">
+                        <svg class="w-4 h-4 mr-1 text-[#2563eb]" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.353 3.43 9.368 8.243 10.748.6.11.82-.26.82-.577 0-.285-.01-1.037-.015-2.036-3.338.724-4.042-1.611-4.042-1.611-.546-1.387-1.334-1.758-1.334-1.758-1.09-.745.083-.729.083-.729 1.206.085 1.838 1.23 1.838 1.23 1.066 1.838 2.809 1.305 3.493.998.107-.775.419-1.305.762-1.605-2.665-.304-5.466-1.332-5.466-5.93 0-1.31.468-2.38 1.236-3.218-.124-.303-.536-1.524.118-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.046.138 3.003.404 2.292-1.552 3.3-1.23 3.3-1.23.654 1.652.242 2.873.118 3.176.77.838 1.233 1.908 1.233 3.218 0 4.59-2.805 5.62-5.474 5.922.43.37.823 1.102.823 2.222 0 1.604-.014 2.897-.014 3.297 0 .319.216.694.829.577C18.57 21.36 22 17.34 22 12 22 5.373 16.627 0 10 0z"/></svg>
+                        GitHub
+                    </a>
+                    <a href="https://www.linkedin.com/in/manan26/" target="_blank" class="text-sm font-medium text-[#c9d1d9] hover:text-[#2563eb] transition duration-150 flex items-center">
+                        <svg class="w-4 h-4 mr-1 text-[#2563eb]" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20.5 2.5a.5.5 0 00-.5-.5H3.5a.5.5 0 00-.5.5v17a.5.5 0 00.5.5h17a.5.5 0 00.5-.5v-17zM8 20H4V9h4v11zm-2-12a2 2 0 110-4 2 2 0 010 4zM20 20h-4V13c0-1.65-.32-2.14-1.2-2.14s-1.8.49-1.8 2.14v7h-4V9h4v1.85c.66-1.07 1.83-1.85 3.35-1.85 2.76 0 4.45 1.87 4.45 5.86V20z"/></svg>
+                        LinkedIn
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </header>
+
+    
+
+    <main class="max-w-6xl mx-auto py-12 px-4 sm:px-6 lg:px-8">
+
+        <!-- Introduction --><section id="introduction" class="mb-12 py-4 px-0 border-b border-[#30363d]">
+            <h2 class="text-2xl font-bold section-title mb-4">Introduction</h2>
+            <p class="text-base text-[#c9d1d9] mb-4 max-w-4xl">
+                I am an <b>AI and Data Science engineer</b> focused on bridging the gap between advanced predictive modeling and <b>secure</b>, <b>production deployment</b>. My profile is backed by months of enterprise experience in <b>Data Security</b> and demonstrated engineering discipline, including DSA mastery, which allows me to deliver robust, full-cycle AI solutions.
+            </p>
+        </section>
+
+        <!-- Skills Matrix Section --><section id="skills" class="mb-16">
+            <h2 class="text-3xl font-bold section-title mb-6">Technical Skills Stack</h2>
+            <div class="bg-[#161b22] p-6 rounded-xl shadow-inner">
+                
+                <div class="grid md:grid-cols-3 gap-8 text-sm">
+                    <!-- Column 1: AI/ML/Data --><div>
+                        <h3 class="text-lg font-semibold text-[#2563eb] mb-3">AI & Data Science</h3>
+                        <ul class="list-disc list-inside space-y-1">
+                            <li><b>Generative AI (LLMs)</b>, NLP, CV</li>
+                            <li>Time Series, Quant Metrics (Sharpe/Alpha)</li>
+                            <li>Python (Pandas, Scikit-learn), <b>Advanced DSA</b></li>
+                        </ul>
+                    </div>
+                    <!-- Column 2: MLOps/DevOps --><div>
+                        <h3 class="text-lg font-semibold text-[#2563eb] mb-3">MLOps & DevOps</h3>
+                        <ul class="list-disc list-inside space-y-1">
+                            <li><b>Terraform</b> (IaC), Docker, Kubernetes (Basics)</li>
+                            <li><b>GitHub Actions</b> (CI/CD/CT)</li>
+                            <li>GCP (Cloud Run, APIGW), Designing  Pipeline</li>
+                        </ul>
+                    </div>
+                    <!-- Column 3: Infra & Security --><div>
+                        <h3 class="text-lg font-semibold text-[#2563eb] mb-3">Infrastructure & Security</h3>
+                        <ul class="list-disc list-inside space-y-1">
+                            <li><b>Data Warehouse Security</b>, IaC Security</li>
+                            <li><b>Okta/SCIM</b> Integration, Access Control</li>
+                            <li>Snowflake, Advanced SQL, Data Modeling</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Experience Section --><section id="experience" class="mb-16">
+            <h2 class="text-3xl font-bold section-title mb-8">Professional Experience</h2>
+            <div class="space-y-6">
+                
+                <!-- Experience Item 1: Security Analyst Associate (Full-Time) --><div class="bg-[#161b22] p-6 rounded-xl border border-[#30363d]">
+                    <h3 class="text-xl font-bold text-white">Data Warehouse Security Analyst Associate</h3>
+                    <p class="text-[#8b949e] italic">Colgate-Palmolive India Limited (June 2025 - Present)</p>
+                    <ul class="list-disc list-inside mt-3 space-y-1 text-sm text-[#c9d1d9]">
+                        <li>Applied <b>DevSecOps principles</b> to manage and secure data warehouse infrastructure using <b>Terraform (IaC)</b>.</li>
+                        <li>Implemented and maintained <b>Okta/SCIM integration</b> for robust identity and access management.</li>
+                        <li>Focused on securing large-scale data platforms and ensuring compliance for sensitive data access.</li>
+                    </ul>
+                </div>
+                
+                <!-- Experience Item 2: Security Analyst Intern --><div class="bg-[#161b22] p-6 rounded-xl border border-[#30363d]">
+                    <h3 class="text-xl font-bold text-white">Data Warehouse Security Analyst Intern</h3>
+                    <p class="text-[#8b949e] italic">Colgate-Palmolive India Limited (March 2025 - May 2025)</p>
+                    <ul class="list-disc list-inside mt-3 space-y-1 text-sm text-[#c9d1d9]">
+                        <li>Gained specialized exposure to <b>data access control</b>, <b>governance</b>, and security processes within the data warehousing setup.</li>
+                        <li>Contributed to initial audits and security reviews of cloud resources.</li>
+                    </ul>
+                </div>
+
+                <!-- Experience Item 3: Data Analyst Intern --><div class="bg-[#161b22] p-6 rounded-xl border border-[#30363d]">
+                    <h3 class="text-xl font-bold text-white">Data Analyst Intern</h3>
+                    <p class="text-[#8b949e] italic">Colgate-Palmolive India Limited  (June 2024 - Dec 2024)</p>
+                    <ul class="list-disc list-inside mt-3 space-y-1 text-sm text-[#c9d1d9]">
+                        <li>Designed, managed and optimized <b>data models</b> and <b>dashboards</b> using <b>Sigma</b>, <b>Domo</b> and <b>Tableau</b>, improving reporting efficiency by 30%.</li>
+                        <li>Enhanced data <b>accuracy</b> and <b>integrity</b> by integrating datasets from <b>MySQL</b>, <b>Snowflake</b> and <b>BigQuery</b>.</li>
+                        <li>Streamlined <b>data workflows</b>, reducing redundancy and enabling faster insights generation.</li>
+                        <li>Delivered <b>actionable insights</b>, driving a <b>10% improvement</b> in operational KPIs.</li>
+                    </ul>
+                </div>
+
+            </div>
+        </section>
+        
+        <!-- Projects Section - RANKED BY DATA SCIENTIST PRIORITY --><section id="projects">
+            <h2 class="text-3xl font-bold section-title mb-8">Personal Projects</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                
+                <!-- 1. Poker Hand Analyzer (Algorithms/Probability) --><a href="https://github.com/manan2607/Poker_predictor" target="_blank" class="card bg-[#161b22] p-6 rounded-xl border border-[#30363d] block">
+                    <h3 class="text-2xl font-bold text-[#2563eb]">1. Poker Hand Analyzer</h3>
+                    <p class="text-[#8b949e] mt-1"><b>Domain:</b> Advanced Algorithms & Probability</p>
+                    <p class="mt-4 text-[#c9d1d9] text-sm">Calculates hand equity against multiple opponents using a <b>Monte Carlo simulation</b> and provides optimal strategic recommendations based on pot odds.</p>
+                    <div class="mt-4">
+                        <span class="inline-block bg-[#2563eb]/20 text-[#2563eb] text-xs font-semibold px-3 py-1 rounded-full mr-2">Monte Carlo Simulation</span>
+                        <span class="inline-block bg-[#2563eb]/20 text-[#2563eb] text-xs font-semibold px-3 py-1 rounded-full mr-2">Probability</span>
+                        <span class="inline-block bg-[#2563eb]/20 text-[#2563eb] text-xs font-semibold px-3 py-1 rounded-full">Complex Algorithm Design</span>
+                    </div>
+                </a>
+
+                <!-- 2. FinZen (Financial MLOps) --><a href="https://manan2607.github.io/FinZen/" target="_blank" class="card bg-[#161b22] p-6 rounded-xl border border-[#30363d] block">
+                    <h3 class="text-2xl font-bold text-[#2563eb]">2. FinZen</h3>
+                    <p class="text-[#8b949e] mt-1"><b>Domain:</b> Financial MLOps & Time Series</p>
+                    <p class="mt-4 text-[#c9d1d9] text-sm">Designed time series models for quantitative finance and automated the delivery of key metrics (Sharpe/Alpha) using automated CI/CD reporting.</p>
+                    <div class="mt-4">
+                        <span class="inline-block bg-[#2563eb]/20 text-[#2563eb] text-xs font-semibold px-3 py-1 rounded-full mr-2">Quant Metrics</span>
+                        <span class="inline-block bg-[#2563eb]/20 text-[#2563eb] text-xs font-semibold px-3 py-1 rounded-full mr-2">Time Series Analysis</span>
+                        <span class="inline-block bg-[#2563eb]/20 text-[#2563eb] text-xs font-semibold px-3 py-1 rounded-full">GitHub Actions</span>
+                    </div>
+                </a>
+                
+                <!-- 3. Multi Modal System (Advanced AI) --><a href="https://github.com/manan2607/MultiModal_Sentiment_Analysis" target="_blank" class="card bg-[#161b22] p-6 rounded-xl border border-[#30363d] block">
+                    <h3 class="text-2xl font-bold text-[#2563eb]">3. Multi Modal System</h3>
+                    <p class="text-[#8b949e] mt-1"><b>Domain:</b> Advanced AI & Deep Learning</p>
+                    <p class="mt-4 text-[#c9d1d9] text-sm">Developed a sophisticated system capable of simultaneous analysis of facial data and voice transcripts for comprehensive input understanding.</p>
+                    <div class="mt-4">
+                        <span class="inline-block bg-[#2563eb]/20 text-[#2563eb] text-xs font-semibold px-3 py-1 rounded-full mr-2">Deepface</span>
+                        <span class="inline-block bg-[#2563eb]/20 text-[#2563eb] text-xs font-semibold px-3 py-1 rounded-full mr-2">Whisper Integration</span>
+                        <span class="inline-block bg-[#2563eb]/20 text-[#2563eb] text-xs font-semibold px-3 py-1 rounded-full">Multimodal Fusion</span>
+                    </div>
+                </a>
+
+                <!-- 4. Air Canvas: Virtual Drawing Board (New Project) --><a href="https://github.com/manan2607/AirCanvas" target="_blank" class="card bg-[#161b22] p-6 rounded-xl border border-[#30363d] block">
+                    <h3 class="text-2xl font-bold text-[#2563eb]">4. Air Canvas: Virtual Drawing Board</h3>
+                    <p class="text-[#8b949e] mt-1"><b>Domain:</b> Real-Time Computer Vision & Tracking</p>
+                    <p class="mt-4 text-[#c9d1d9] text-sm">A real-time CV application using <b>OpenCV</b> for virtual drawing; tracks a colored object using HSV masking and translates movement to canvas actions.</p>
+                    <div class="mt-4">
+                        <span class="inline-block bg-[#2563eb]/20 text-[#2563eb] text-xs font-semibold px-3 py-1 rounded-full mr-2">Real-Time CV</span>
+                        <span class="inline-block bg-[#2563eb]/20 text-[#2563eb] text-xs font-semibold px-3 py-1 rounded-full mr-2">HSV Color Masking</span>
+                        <span class="inline-block bg-[#2563eb]/20 text-[#2563eb] text-xs font-semibold px-3 py-1 rounded-full">Object Tracking (OpenCV)</span>
+                    </div>
+                </a>
+                
+                <!-- 5. QuickBytes (NLP Automation) --><a href="https://manan2607.github.io/QuickBytes/" target="_blank" class="card bg-[#161b22] p-6 rounded-xl border border-[#30363d] block">
+                    <h3 class="text-2xl font-bold text-[#2563eb]">5. QuickBytes</h3>
+                    <p class="text-[#8b949e] mt-1"><b>Domain:</b> NLP Automation & CI/CD</p>
+                    <p class="mt-4 text-[#c9d1d9] text-sm">Automated content generation and data extraction using Generative AI (Hugging Face models) with emphasis on pipeline reliability and continuous integration.</p>
+                    <div class="mt-4">
+                        <span class="inline-block bg-[#2563eb]/20 text-[#2563eb] text-xs font-semibold px-3 py-1 rounded-full mr-2">Hugging Face GenAI</span>
+                        <span class="inline-block bg-[#2563eb]/20 text-[#2563eb] text-xs font-semibold px-3 py-1 rounded-full mr-2">Web Scraping</span>
+                        <span class="inline-block bg-[#2563eb]/20 text-[#2563eb] text-xs font-semibold px-3 py-1 rounded-full">CI/CD Reliability</span>
+                    </div>
+                </a>
+                
+                <!-- 6. Fione (Computer Vision) --><a href="https://github.com/manan2607/Fione" target="_blank" class="card bg-[#161b22] p-6 rounded-xl border border-[#30363d] block">
+                    <h3 class="text-2xl font-bold text-[#2563eb]">6. Fione</h3>
+                    <p class="text-[#8b949e] mt-1"><b>Domain:</b> Computer Vision</p>
+                    <p class="mt-4 text-[#c9d1d9] text-sm">An image classification project utilizing Deep Learning for fire detection. Demonstrated efficiency using the Transfer Learning paradigm.</p>
+                    <div class="mt-4">
+                        <span class="inline-block bg-[#2563eb]/20 text-[#2563eb] text-xs font-semibold px-3 py-1 rounded-full mr-2">Deep Learning (CNNs)</span>
+                        <span class="inline-block bg-[#2563eb]/20 text-[#2563eb] text-xs font-semibold px-3 py-1 rounded-full mr-2">Transfer Learning</span>
+                        <span class="inline-block bg-[#2563eb]/20 text-[#2563eb] text-xs font-semibold px-3 py-1 rounded-full">Image Classification</span>
+                    </div>
+                </a>
+
+                <!-- 7. Medibot (GenAI Chatbot)<a href="https://github.com/aksharmaports/medibot-llm" target="_blank" class="card bg-[#161b22] p-6 rounded-xl border border-[#30363d] block">
+                    <h3 class="text-2xl font-bold text-[#2563eb]">7. Medibot</h3>
+                    <p class="text-[#8b949e] mt-1"><b>Domain:</b> Generative AI Chatbot</p>
+                    <p class="mt-4 text-[#c9d1d9] text-sm">Built a medical chatbot using LLMs capable of contextual Q&A via RAG from complex PDF documents, solving specialized information retrieval problems.</p>
+                    <div class="mt-4">
+                        <span class="inline-block bg-[#2563eb]/20 text-[#2563eb] text-xs font-semibold px-3 py-1 rounded-full mr-2">LLMs (GenAI)</span>
+                        <span class="inline-block bg-[#2563eb]/20 text-[#2563eb] text-xs font-semibold px-3 py-1 rounded-full mr-2">PDF Analysis</span>
+                        <span class="inline-block bg-[#2563eb]/20 text-[#2563eb] text-xs font-semibold px-3 py-1 rounded-full">Contextual Q&A</span>
+                    </div>
+                </a> -->
+
+            </div>
+        </section>
+
+    </main>
+    
+    <!-- Footer --><footer class="mt-12 py-6 px-4 sm:px-6 lg:px-8 bg-[#161b22] rounded-t-xl text-center text-sm text-[#8b949e]">
+        <p>© 2025 Manan Gupta Built to showcase Data Scientist & MLOps and AI/ML expertise.</p>
+        <p class="mt-1">Connect: <a href="mailto:manangupta.2607@gmail.com" class="text-[#2563eb] hover:underline">Email</a> | <a href="https://www.linkedin.com/in/manan26/" target="_blank" class="text-[#2563eb] hover:underline">LinkedIn</a> | <a href="https://github.com/manan2607" target="_blank" class="text-[#2563eb] hover:underline">GitHub</a></p>
+    </footer>
+
+</body>
+</html>
